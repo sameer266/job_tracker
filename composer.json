@@ -1,0 +1,19 @@
+{
+    "name": "lenovo/jobtracker",
+    "description": "-",
+    "autoload": {
+        "psr-4": {
+            "Lenovo\\Jobtracker\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "sam"
+        }
+    ],
+    "require": {
+        "google/apiclient": "^2.19",
+        "phpmailer/phpmailer": "^7.0",
+        "kreait/firebase-php": "^6.9"
+    }
+}
